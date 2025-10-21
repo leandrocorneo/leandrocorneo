@@ -6,4 +6,4 @@
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=leandrocorneo&layout=compact&theme=radical)
 
 
-<p>Trabalhando na Cooperja<br/> Eu sou desenvolvedor FullStack</p>
+<p>Desenvolvedor FullStack</p>
